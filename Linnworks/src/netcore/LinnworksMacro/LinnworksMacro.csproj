@@ -2,11 +2,25 @@
 
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
-	<LangVersion>10</LangVersion>
-    <Version>0.0.0.0</Version>
+	  <LangVersion>10</LangVersion>
     <GenerateAssemblyConfigurationAttribute>false</GenerateAssemblyConfigurationAttribute>
     <GenerateAssemblyCompanyAttribute>false</GenerateAssemblyCompanyAttribute>
     <GenerateAssemblyProductAttribute>false</GenerateAssemblyProductAttribute>
+    
+    <!-- NuGet Package Configuration -->
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>AppsRishvi.LinnworksNetSDK</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Rishvi</Authors>
+    <Company>Rishvi</Company>
+    <Product>AppsRishvi.LinnworksNetSDK</Product>
+    <Description>Linnworks .NET SDK - Complete SDK for Linnworks e-commerce platform including API, API2, and Macro automation capabilities</Description>
+    <PackageTags>linnworks;api;sdk;ecommerce;automation;macro</PackageTags>
+    <PackageProjectUrl>https://github.com/AppsRishvi/LinnworksNetSDK</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/AppsRishvi/LinnworksNetSDK</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
   </PropertyGroup>
 
   <ItemGroup>
